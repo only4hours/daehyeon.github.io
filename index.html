@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="신대현의 연구 포트폴리오. 실시간 시스템, 위성·관측 데이터 기반 재난 예측 연구.">
+  <title>신대현 — Research Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%237c2c86'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia' font-size='42' fill='white'%3ER%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css?v=893a31848aca">
+  <script src="./script.js?v=1719d702d2de" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <div class="page-grid">
+    <aside class="profile" aria-label="연구자 소개와 목차">
+      <div class="profile-top">
+        <a class="profile-name" href="#about">신대현<span>Daehyeon Shin</span></a><p class="degree">M.Sc. Candidate</p><p class="affiliation">우주공학과<br>시스템소프트웨어 연구실</p><p class="profile-focus">Real-time systems <br>Satellite data &amp; AI</p>
+      </div>
+      <div class="profile-links"><a class="email-link" href="mailto:daehyeonsin8@gmail.com">daehyeonsin8@gmail.com</a></div>
+      <nav class="section-nav" aria-label="페이지 목차"><a href="#about" aria-current="location">Overview</a><a href="#research">Projects</a><a href="#publications">Publications</a><a href="#experience">Experience</a></nav>
+      <p class="profile-foot">RESEARCH PORTFOLIO</p>
+    </aside>
+    <main id="main">
+      <section id="about" class="introduction" aria-labelledby="page-title">
+        <h1 id="page-title">Overview</h1>
+        <p class="intro-lead">실시간 시스템 · 위성 데이터<br>기반 연구 및 개발</p>
+        <div class="intro-bottom">
+          <ul class="project-bullets intro-points">
+            <li>RTEMS 모니터링 도구·비행 소프트웨어 시뮬레이터 개발 참여</li>
+            <li>하천 수위 예측 모델 개발 및 산불 예측 실험·평가</li>
+          </ul>
+          <dl class="interests"><dt>Research interests</dt><dd>실시간 시스템</dd><dd>위성영상·시계열 예측</dd><dd>위성영상 해상도 향상</dd></dl>
+        </div>
+        <div class="overview-summaries">
+          <nav class="overview-projects" aria-labelledby="research-title">
+            <div class="section-heading"><h2 id="research-title">Projects</h2></div>
+            <ol class="project-directory" aria-label="프로젝트 바로가기">
+              <li><a href="#study-kernel"><span class="directory-number">01</span><span class="directory-title">고신뢰성 실시간 멀티태스킹 지원 커널 개발 및 검증</span><span class="directory-kind">산학협력과제</span></a></li>
+              <li><a href="#study-lig"><span class="directory-number">02</span><span class="directory-title">비행 소프트웨어 시뮬레이터 개발</span><span class="directory-kind">산학협력과제</span></a></li>
+              <li><a href="#study-naraspace"><span class="directory-number">03</span><span class="directory-title">인공위성-IoT 융합 기반의 초광역 재난 예측 및 스마트 안전 대응 플랫폼 개발</span><span class="directory-kind">산학 공동연구과제</span></a></li>
+            </ol>
+          </nav>
+
+          <nav class="paper-directory" aria-labelledby="paper-directory-title">
+            <div class="paper-directory-heading">
+              <h2 id="paper-directory-title">Publications</h2>
+            </div>
+            <ol class="paper-directory-list">
+              <li><a href="#pub-rtems-kernel"><span class="paper-directory-kind">학술지</span><span class="paper-directory-title">RTEMS 커널 API 기반 경량 실시간 모니터링 시스템</span><span class="paper-directory-status">2026 · 게재</span></a></li>
+              <li><a href="#pub-wildfire-ensemble"><span class="paper-directory-kind">학술지</span><span class="paper-directory-title">활성 화재 영역 예측을 위한 위성 시계열 기반 U-Net-3D 앙상블</span><span class="paper-directory-status">수정 후 게재</span></a></li>
+              <li><a href="#pub-racs-poster"><span class="paper-directory-kind">포스터</span><span class="paper-directory-title">Interpreter-Based SPARC Emulation Framework</span><span class="paper-directory-status">2026 · 발표</span></a></li>
+              <li><a href="#pub-river-lstm"><span class="paper-directory-kind">학술대회</span><span class="paper-directory-title">다중출력 LSTM을 이용한 대전 지역 하천의 다지점 수위 예측</span><span class="paper-directory-status">2026</span></a></li>
+              <li><a href="#pub-sparc-dispatch"><span class="paper-directory-kind">학술대회</span><span class="paper-directory-title">에뮬레이터 환경에서의 SPARC ISA 인터프리터 dispatch 최적화 기법</span><span class="paper-directory-status">2026</span></a></li>
+              <li><a href="#pub-rtems-monitoring"><span class="paper-directory-kind">학술대회</span><span class="paper-directory-title">RTEMS 기반 모니터링·시각화 도구</span><span class="paper-directory-status">2025</span></a></li>
+              <li><a href="#pub-rtems-events"><span class="paper-directory-kind">학술대회</span><span class="paper-directory-title">RTEMS QDP 실시간 모니터링을 위한 시스템 이벤트 추출</span><span class="paper-directory-status">2025</span></a></li>
+            </ol>
+          </nav>
+        </div>
+      </section>
+
+      <section id="research" class="research-section" aria-labelledby="projects-detail-title">
+        <h2 id="projects-detail-title" class="visually-hidden">Projects</h2>
+        <div id="lab-projects" class="project-collection">
+          <article id="study-kernel" class="project-entry" aria-labelledby="kernel-title">
+            <header class="project-heading">
+              <p class="project-eyebrow"><span class="project-number">01</span><span class="project-type">산학협력과제</span></p>
+              <h3 class="project-title" id="kernel-title">고신뢰성 실시간 멀티태스킹 지원 커널 개발 및 검증</h3>
+            </header>
+            <dl class="project-meta" aria-label="커널 개발 과제 정보">
+              <div><dt>과제 유형</dt><dd>산학협력과제</dd></div>
+              <div><dt>지원기관</dt><dd>LIG D&amp;A</dd></div>
+              <div class="project-period"><dt>기간</dt><dd><time datetime="2024-11-01">2024-11-01</time> ~ <time datetime="2025-10-31">2025-10-31</time></dd></div>
+            </dl>
+            <div class="project-content" id="study-kernel-content" tabindex="-1">
+              <section class="project-section" aria-labelledby="kernel-overview">
+                <h4 id="kernel-overview">과제 개요</h4>
+                <ul class="project-bullets">
+                  <li>고신뢰성 실시간 멀티태스킹 지원 커널의 개발·동작 검증을 목표로 하는 산학협력과제</li>
+                  <li>RTEMS 커널 사용자 편의성 개선</li>
+                </ul>
+              </section>
+              <section class="project-section" aria-labelledby="kernel-contribution">
+                <h4 id="kernel-contribution">담당 역할</h4>
+                <ul class="project-bullets">
+                  <li>RTEMS QDP 기반 태스크·자원 모니터링·시각화 도구 개발</li>
+                  <li>Record API 기반 시스템 이벤트 추출·복원 실험</li>
+                  <li>관련 후속 연구 — UART 프레이밍·링버퍼·호스트 파싱 구현 참여</li>
+                </ul>
+              </section>
+              <section class="problem-case" aria-labelledby="kernel-case-title">
+                <h4 class="case-title" id="kernel-case-title">실행 로그를 태스크·자원 상태가 보이는 화면으로 연결</h4>
+                <dl class="case-steps">
+                  <div><dt>문제</dt><dd>개별 로그만으로는 태스크 전환과 CPU·스택 사용 상태를 함께 파악하기 어려움</dd></div>
+                  <div><dt>접근</dt><dd>시스템 이벤트의 발생 시각·종류를 해석하고, 태스크 전환·자원 계측 정보를 공통 로그 형식으로 구성</dd></div>
+                  <div><dt>검증</dt><dd>QEMU에서 Record API 이벤트 추출·복원 확인. 이후 SIS에서 표준 API 계측 → 파일 저장 → Python 파싱·화면 표시까지 연동 확인</dd></div>
+                  <div><dt>결과</dt><dd>태스크 전환 타임라인과 CPU·스택 상태를 함께 표시하는 모니터링 도구 구현</dd></div>
+                </dl>
+              </section>
+              <section class="project-section" aria-labelledby="kernel-instrumentation">
+                <h4 id="kernel-instrumentation">공개된 구현 내용 · 실행 상태 계측</h4>
+                <table class="evidence-table paper-result-table instrumentation-table">
+                  <caption>2025 추계학술대회 · 태그 기반 라인 로그로 수집한 항목</caption>
+                  <thead><tr><th scope="col">관측 항목</th><th scope="col">계측 방법</th><th scope="col">표시 정보</th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row">태스크 전환</th><td>Thread Switch Extension<br>전환 발생 시 기록</td><td>발생 시각·전후 태스크 ID<br>실행 타임라인</td></tr>
+                    <tr><th scope="row">CPU 사용량</th><td>CPU Usage Statistics<br>누적 실행시간 주기 샘플링</td><td>구간별 사용률</td></tr>
+                    <tr><th scope="row">스택 사용량</th><td>Stack Checker<br>300ms 주기</td><td>현재·최대·전체 크기</td></tr>
+                  </tbody>
+                </table>
+                <p class="evidence-note paper-result-note">로그 수집은 RTEMS QDP의 SIS 환경, 화면은 Python 애플리케이션으로 구성. <a href="./assets/publications/rtems-monitoring-visualization-2025.pdf?v=a4a976b7ef45#page=2" target="_blank" rel="noopener noreferrer">2025 추계 논문 2쪽 ↗</a></p>
+              </section>
+              <section class="project-section" aria-labelledby="kernel-followup">
+                <h4 id="kernel-followup">관련 후속 연구 · 전송 부담을 줄인 모니터링</h4>
+                <p class="evidence-note">2026 스마트미디어저널 · 과제 종료 후 발표한 관련 연구</p>
+                <p>RTEMS Record의 부가 메타데이터와 전송 부담에 대응해, 필요한 이벤트만 작은 패킷으로 전달하는 모니터링 구조 연구.</p>
+                <ol class="implementation-flow" aria-label="후속 논문의 모니터링 처리 흐름">
+                  <li><strong>이벤트 계측</strong><span>태스크 전환·스택·메타정보</span></li>
+                  <li><strong>패킷 구성</strong><span>헤더·길이·페이로드·CRC16</span></li>
+                  <li><strong>전송 분리</strong><span>링버퍼 적재·1초 주기 flush</span></li>
+                  <li><strong>호스트 처리</strong><span>프레임 검사·복원·GUI 표시</span></li>
+                </ol>
+                <figure class="evidence-figure kernel-gui-figure">
+                <a href="./assets/rtems-monitoring-gui-2026.png" target="_blank" rel="noopener noreferrer" aria-label="학술지 RTEMS 모니터링 GUI 원본 크게 보기">
+                  <img src="./assets/rtems-monitoring-gui-2026.png" alt="태스크별 CPU 사용률·스택 상태 대시보드와 태스크 전환 횟수·타임라인을 보여주는 RTEMS 모니터링 도구" width="1825" height="2082" loading="lazy" decoding="async">
+                </a>
+                <figcaption>관련 후속 연구의 모니터링 GUI — 출처: <a href="./assets/publications/rtems-kernel-monitoring-2026.pdf?v=f5932d3019db#page=4" target="_blank" rel="noopener noreferrer">「RTEMS 커널 API 기반 경량 실시간 모니터링 시스템」(2026), 그림 2</a></figcaption>
+              </figure>
+                <div class="topic-outcomes">
+                  <h5 class="paper-result-heading">전송량 비교 · 1,581 → 548 bytes/s</h5>
+                  <table class="evidence-table paper-result-table">
+                    <caption>2026 학술지 표 1·그림 4 · 공동 연구의 비교 결과</caption>
+                    <thead><tr><th scope="col">비교 항목</th><th scope="col">RTEMS Record</th><th scope="col">제안 방식</th></tr></thead>
+                    <tbody>
+                      <tr><th scope="row">태스크 전환 이벤트 (B)</th><td>16</td><td>12</td></tr>
+                      <tr><th scope="row">스택 이벤트 (B)</th><td>16</td><td>15</td></tr>
+                      <tr><th scope="row">태스크 메타정보 (B)</th><td>24</td><td>27</td></tr>
+                      <tr><th scope="row">전송량 (bytes/s)</th><td>1,581</td><td><strong>548</strong></td></tr>
+                    </tbody>
+                  </table>
+                  <p class="evidence-note paper-result-note">SIS · 60초 워크로드 · UART 115,200bps(8-N-1) 전송 지연의 소프트웨어 모사. <a href="./assets/publications/rtems-kernel-monitoring-2026.pdf?v=f5932d3019db#page=5" target="_blank" rel="noopener noreferrer">학술지 5–7쪽 ↗</a></p>
+                  <p><strong>결과 해석:</strong> 태스크 메타정보는 3B 증가했지만, 전환·스택 이벤트와 부가 정보의 전송 부담을 줄여 해당 실험의 전체 전송량 약 65.3% 감소.</p>
+                </div>
+              </section>
+              <section class="project-section" aria-labelledby="kernel-papers">
+                <h4 id="kernel-papers">관련 논문</h4>
+                <ul class="related-publications">
+                  <li><a href="#pub-rtems-events">시스템 이벤트 추출 · 2025 춘계학술대회 ↗</a></li>
+                  <li><a href="#pub-rtems-monitoring">모니터링·시각화 도구 · 2025 추계학술대회 ↗</a></li>
+                  <li><a href="#pub-rtems-kernel">관련 후속 연구 · 경량 실시간 모니터링 시스템 · 2026 학술지 ↗</a></li>
+                </ul>
+              </section>
+              <p class="evidence-note confidentiality-note"><strong>※ 계약상 비밀유지 의무에 따라 과제 세부 내용은 제외하고, 공개된 논문 범위로 작성했습니다.</strong></p>
+            </div>
+          </article>
+
+          <article id="study-lig" class="project-entry" aria-labelledby="lig-title">
+            <header class="project-heading">
+              <p class="project-eyebrow"><span class="project-number">02</span><span class="project-type">산학협력과제</span></p>
+              <h3 class="project-title" id="lig-title">비행 소프트웨어 시뮬레이터 개발</h3>
+            </header>
+            <dl class="project-meta" aria-label="비행 소프트웨어 시뮬레이터 과제 정보">
+              <div><dt>과제 유형</dt><dd>산학협력과제</dd></div>
+              <div><dt>관련 기업</dt><dd>LIG D&amp;A</dd></div>
+              <div><dt>협업 형태</dt><dd>타 대학과 공동 수행</dd></div>
+              <div class="project-period"><dt>기간</dt><dd><time datetime="2026-04-01">2026-04-01</time> ~ <time datetime="2026-12-31">2026-12-31</time></dd></div>
+            </dl>
+            <div class="project-content" id="study-lig-content" tabindex="-1">
+              <section class="project-section" aria-labelledby="lig-overview">
+                <h4 id="lig-overview">과제 개요</h4>
+                <ul class="project-bullets">
+                  <li>타 대학과 공동 수행한 비행 소프트웨어 시뮬레이터 개발 산학협력과제</li>
+                  <li>명령어 집합(ISA) 수준에서 비행 소프트웨어의 실행을 모사하는 시뮬레이터 개발</li>
+                </ul>
+              </section>
+              <section class="project-section" aria-labelledby="lig-contribution">
+                <h4 id="lig-contribution">담당 역할</h4>
+                <ul class="project-bullets">
+                  <li>Renode 기반 SPARC V8 인터프리터 엔진 구현 담당</li>
+                  <li>명령어 인출·해석·실행과 트랩·인터럽트 처리 흐름 구현, 기능 검증</li>
+                </ul>
+              </section>
+              <section class="problem-case" aria-labelledby="lig-case-title">
+                <h4 class="case-title" id="lig-case-title">명령어 실행을 관찰하면서 동작의 정확성 검증</h4>
+                <dl class="case-steps">
+                  <div><dt>문제</dt><dd>초기 소프트웨어 검증 단계에서 명령어별 상태 변화와 SPARC V8 실행 규칙을 확인할 수 있는 실행 환경 필요</dd></div>
+                  <div><dt>접근</dt><dd>명령어를 순차적으로 해석·실행하는 엔진을 구성하고, 정상 실행과 예외 처리 경로를 나눠 검증</dd></div>
+                  <div><dt>검증 전략</dt><dd>지연 슬롯·레지스터 윈도·트랩의 표적 시험과 CoreMark 프로그램의 실행 결과 교차검증을 함께 수행</dd></div>
+                </dl>
+              </section>
+              <section class="project-section" aria-labelledby="lig-engine">
+                <h4 id="lig-engine">공개된 엔진 구조와 구현 범위</h4>
+                <ul class="project-bullets">
+                  <li><strong>실행 루프:</strong> Fetch → Decode → Execute, PC/nPC·레지스터·조건 코드·메모리 상태 갱신</li>
+                  <li><strong>실행 규칙:</strong> 분기·지연 슬롯과 SAVE/RESTORE의 레지스터 윈도 전이 반영</li>
+                  <li><strong>예외 처리:</strong> 동기 트랩과 비동기 IRQ를 구분하고, 상태·PC/nPC 저장과 벡터 계산을 공통 진입 경로로 연결</li>
+                </ul>
+                <figure class="evidence-figure simulator-engine-figure">
+                <a href="./assets/racs-sparc-engine-2026.png" target="_blank" rel="noopener noreferrer" aria-label="SPARC V8 인터프리터 엔진 구조 원본 크게 보기">
+                  <img src="./assets/racs-sparc-engine-2026.png" alt="Fetcher·Decoder·Executor의 명령어 실행 흐름과 공통 트랩·인터럽트 처리 경로를 나타낸 SPARC V8 인터프리터 엔진 구조" width="3699" height="2005" loading="lazy" decoding="async">
+                </a>
+                <figcaption>SPARC V8 인터프리터 엔진 구조 — 출처: <a href="./assets/publications/racs-sparc-emulation-poster-2026.pdf?v=851dd0c091ff#page=1" target="_blank" rel="noopener noreferrer">「Interpreter-Based SPARC Emulation Framework」, RACS 2026 포스터, Figure 1</a></figcaption>
+              </figure>
+              </section>
+              <section class="project-section" aria-labelledby="lig-validation">
+                <h4 id="lig-validation">기능 검증 결과 · 표적 시험 7항목 PASS</h4>
+                <table class="evidence-table paper-result-table simulator-test-table">
+                  <caption>RACS 2026 포스터 표 1 · 공동 연구 검증 결과</caption>
+                  <thead><tr><th scope="col">검증 항목</th><th scope="col">확인 내용</th><th scope="col">결과</th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row">지연 슬롯</th><td>분기 조건·annul 조합 4조건</td><td>PASS</td></tr>
+                    <tr><th scope="row">레지스터 윈도</th><td>Out/In 공유·CWP 전이</td><td>PASS</td></tr>
+                    <tr><th scope="row">윈도 오버플로</th><td>TT 0x05 · 벡터 0x50</td><td>PASS</td></tr>
+                    <tr><th scope="row">윈도 언더플로</th><td>TT 0x06 · 벡터 0x60</td><td>PASS</td></tr>
+                    <tr><th scope="row">불법 명령어</th><td>TT 0x02 · 벡터 0x20</td><td>PASS</td></tr>
+                    <tr><th scope="row">메모리 정렬</th><td>TT 0x07 · 벡터 0x70</td><td>PASS</td></tr>
+                    <tr><th scope="row">0으로 나누기</th><td>TT 0x2A · 벡터 0x2A0</td><td>PASS</td></tr>
+                  </tbody>
+                </table>
+                <p class="program-verification"><strong>프로그램 수준 검증:</strong> CoreMark CRC 5개 항목에서 Renode DBT와 일치. 그중 기대값이 있는 앞 4개 항목은 EEMBC 값과도 일치.</p>
+                <details class="verification-details" id="lig-coremark-details">
+                  <summary>CoreMark CRC 대조값 보기</summary>
+                  <div class="verification-body">
+                    <table class="evidence-table paper-result-table">
+                      <caption>포스터 표 2 · 두 엔진의 기능적 결과 비교</caption>
+                      <thead><tr><th scope="col">항목</th><th scope="col">인터프리터 / DBT</th><th scope="col">EEMBC 기대값</th></tr></thead>
+                      <tbody>
+                        <tr><th scope="row">Seed CRC</th><td>0x18F2 / 0x18F2</td><td>0x18F2</td></tr>
+                        <tr><th scope="row">List CRC</th><td>0xE3C1 / 0xE3C1</td><td>0xE3C1</td></tr>
+                        <tr><th scope="row">Matrix CRC</th><td>0x0747 / 0x0747</td><td>0x0747</td></tr>
+                        <tr><th scope="row">State CRC</th><td>0x8D84 / 0x8D84</td><td>0x8D84</td></tr>
+                        <tr><th scope="row">Final CRC</th><td>0x5249 / 0x5249</td><td>미제시</td></tr>
+                      </tbody>
+                    </table>
+                    <p class="evidence-note paper-result-note">실행 결과의 일치 검증이며, 실행 속도나 전체 ISA 커버리지의 측정값은 아님.</p>
+                  </div>
+                </details>
+              </section>
+              <section class="project-section" aria-labelledby="lig-dispatch">
+                <h4 id="lig-dispatch">최적화 기법 공동 연구 · 반복 decode 재사용</h4>
+                <ul class="project-bullets">
+                  <li><strong>검토 문제:</strong> 반복 실행 구간에서 매번 수행되는 명령어 해석·핸들러 선택 비용</li>
+                  <li><strong>논문 제안:</strong> PC와 원래 32비트 명령어가 모두 일치할 때만 decode 결과·핸들러를 재사용하고, 불일치 시 기존 해석 경로 수행</li>
+                </ul>
+                <p class="evidence-note">2026 춘계학술대회 논문의 기법 제안 범위. 실행시간·속도 향상률은 미보고이며, 위 RACS 기능 검증과 별도 연구.</p>
+              </section>
+              <section class="project-section" aria-labelledby="lig-papers">
+                <h4 id="lig-papers">관련 발표</h4>
+                <ul class="related-publications">
+                  <li><a href="#pub-racs-poster">엔진 구조·기능 검증 · RACS 2026 포스터 ↗</a></li>
+                  <li><a href="#pub-sparc-dispatch">SPARC ISA 인터프리터 dispatch 최적화 기법 · 2026 춘계학술대회 ↗</a></li>
+                </ul>
+              </section>
+              <p class="evidence-note confidentiality-note"><strong>※ 계약상 비밀유지 의무에 따라 과제 세부 내용은 제외하고, 공개된 논문 범위로 작성했습니다.</strong></p>
+            </div>
+          </article>
+
+          <article id="study-naraspace" class="project-entry" aria-labelledby="naraspace-title">
+            <header class="project-heading">
+              <p class="project-eyebrow"><span class="project-number">03</span><span class="project-type">산학 공동연구과제</span></p>
+              <h3 class="project-title" id="naraspace-title">인공위성-IoT 융합 기반의 초광역 재난 예측 및 스마트 안전 대응 플랫폼 개발</h3>
+            </header>
+            <dl class="project-meta" aria-label="재난 예측 및 안전 대응 플랫폼 과제 정보">
+              <div><dt>과제 유형</dt><dd>산학 공동연구과제</dd></div>
+              <div><dt>지원기관</dt><dd>한국산업기술진흥원(KIAT)</dd></div>
+              <div><dt>공동연구 기업</dt><dd>나라스페이스</dd></div>
+              <div class="project-period"><dt>기간</dt><dd><time datetime="2026-04-01">2026-04-01</time> ~ <time datetime="2026-12-31">2026-12-31</time></dd></div>
+            </dl>
+            <div class="project-content" id="study-naraspace-content" tabindex="-1">
+              <section class="project-section" aria-labelledby="naraspace-overview">
+                <h4 id="naraspace-overview">과제 개요</h4>
+                <p>위성·IoT 자료를 활용한 재난 예측 플랫폼 개발 — 하천 수위 예측과 산불 확산 예측 수행</p>
+              </section>
+              <section class="project-section" aria-labelledby="naraspace-role">
+                <h4 id="naraspace-role">담당 역할</h4>
+                <ul class="project-bullets">
+                  <li><strong>수위 예측:</strong> 데이터 준비·모델 개발·실험·검증·과제 관리 전 과정 담당</li>
+                  <li><strong>산불 확산 예측:</strong> 공동 연구자가 구현한 모델의 비교 실험·성능 검증·과제 관리 담당</li>
+                </ul>
+              </section>
+              <section class="project-section" aria-label="수위 예측과 산불 확산 예측">
+                <section class="project-topic" aria-labelledby="water-level-title">
+                  <h5 id="water-level-title">수위 예측</h5>
+                  <ul class="project-bullets">
+                    <li><strong>구성:</strong> 대전권 10개 지점의 관측 수위 + 기상청 강우 예보 → 9개 지점의 1시간 후 수위 예측</li>
+                    <li><strong>검증:</strong> 같은 관측 수위 입력에 예보를 추가해, 공식 기준 4개 지점의 홍수 주의보·경보 탐지 성능 비교</li>
+                  </ul>
+                  <div class="topic-outcomes">
+                    <h6 id="water-level-results">수위 예측 결과</h6>
+                    <figure class="recall-comparison" aria-labelledby="water-recall-caption">
+                      <figcaption id="water-recall-caption">기상청 강우 예보 결합 전후 · 탐지율 3회 평균</figcaption>
+                      <div class="recall-panels">
+                        <section class="recall-panel" aria-labelledby="water-advisory-title">
+                          <h6 id="water-advisory-title">홍수 주의보 기준</h6>
+                          <div class="recall-bars">
+                            <div class="recall-row"><span class="recall-model">수위만</span><span class="recall-track" aria-hidden="true"><span class="recall-fill" style="--recall:75.64%"></span></span><strong class="recall-value">75.64%</strong></div>
+                            <div class="recall-row is-forecast"><span class="recall-model">수위 + 예보</span><span class="recall-track" aria-hidden="true"><span class="recall-fill" style="--recall:89.74%"></span></span><span class="recall-result"><strong class="recall-value">89.74%</strong><span class="recall-change">+14.10%p</span></span></div>
+                          </div>
+                          <p class="recall-scale">탐지율 0–100%</p>
+                        </section>
+                        <section class="recall-panel" aria-labelledby="water-warning-title">
+                          <h6 id="water-warning-title">홍수 경보 기준</h6>
+                          <div class="recall-bars">
+                            <div class="recall-row"><span class="recall-model">수위만</span><span class="recall-track" aria-hidden="true"><span class="recall-fill" style="--recall:70.37%"></span></span><strong class="recall-value">70.37%</strong></div>
+                            <div class="recall-row is-forecast"><span class="recall-model">수위 + 예보</span><span class="recall-track" aria-hidden="true"><span class="recall-fill" style="--recall:74.07%"></span></span><span class="recall-result"><strong class="recall-value">74.07%</strong><span class="recall-change">+3.70%p</span></span></div>
+                          </div>
+                          <p class="recall-scale">탐지율 0–100%</p>
+                        </section>
+                      </div>
+                    </figure>
+                    <p><strong>결과 해석:</strong> 예보 결합 후 두 탐지율 모두 상승. 주의보 오경보는 평균 3.67 → 4.67개 표본으로 증가해, 놓침과 오경보를 함께 평가.</p>
+                  </div>
+                  <details class="verification-details research-appendix" id="water-evaluation-details">
+                    <summary>관측망·모델 구성·평가 조건 보기</summary>
+                    <div class="verification-body">
+                      <figure class="research-map" aria-labelledby="water-map-caption">
+                    <div class="research-map-grid">
+                      <div class="research-map-panel">
+                        <p class="research-map-step">INPUT · 현재 시각 t</p>
+                        <h6>10개 지점의 관측자료</h6>
+                        <a href="./assets/daejeon-input-map.svg" target="_blank" rel="noopener noreferrer" aria-label="대전권 관측 입력 지도 크게 보기"><picture><source media="screen and (max-width: 570px)" srcset="./assets/daejeon-input-map-mobile.svg"><img src="./assets/daejeon-input-map.svg" alt="대전권 수위 관측소 10곳의 실제 위치. 두계교는 입력 전용이며 나머지 9곳은 예측 대상. 모바일 번호에 해당하는 지점명은 지도 아래에 표시" width="1116" height="1107" loading="lazy" decoding="async"></picture></a>
+                        <p class="research-map-description">최근 24시간 수위 변화·결측 표시<br><span>+ 기상청 강우 예보</span></p>
+                      </div>
+                      <div class="research-map-panel">
+                        <p class="research-map-step">OUTPUT · 1시간 후 t+1</p>
+                        <h6>9개 지점의 수위 예측</h6>
+                        <a href="./assets/daejeon-output-map.svg" target="_blank" rel="noopener noreferrer" aria-label="대전권 수위 예측 대상 지도 크게 보기"><picture><source media="screen and (max-width: 570px)" srcset="./assets/daejeon-output-map-mobile.svg"><img src="./assets/daejeon-output-map.svg" alt="두계교를 제외한 수위 예측 대상 9곳. 복수교·인창교·만년교·원촌교 4곳에는 공식 기준 평가를 뜻하는 이중 원 표시. 모바일 번호에 해당하는 지점명은 지도 아래에 표시" width="1116" height="1107" loading="lazy" decoding="async"></picture></a>
+                        <p class="research-map-description">9개 지점의 예측 수위 산출<br><span>◎ 공식 기준 4개 지점에서 탐지 성능 평가</span></p>
+                      </div>
+                    </div>
+                    <ol class="research-map-key" aria-label="지도 번호별 관측소">
+                      <li><span>01</span> 인창교</li><li><span>02</span> 용촌교</li><li><span>03</span> 두계교 · 입력 전용</li><li><span>04</span> 가수원교</li><li><span>05</span> 만년교</li><li><span>06</span> 한밭대교</li><li><span>07</span> 대덕대교</li><li><span>08</span> 원촌교</li><li><span>09</span> 신구교</li><li><span>10</span> 복수교</li>
+                    </ol>
+                    <figcaption id="water-map-caption">실제 관측소 위치에 따른 입력 → 예측 대상 비교. 이중 원은 공식 기준 평가 지점이며 위험 상태를 나타내지 않습니다. 두계교(계룡시)는 입력에만 사용합니다.<br>행정경계: <a href="https://github.com/southkorea/southkorea-maps#copyright-and-license" target="_blank" rel="noopener noreferrer">KOSTAT 2018 · southkorea-maps</a> · 하천: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors · ODbL 1.0</a></figcaption>
+                  </figure>
+                      <dl class="method-notes" id="water-evaluation-model">
+                        <div><dt>모델</dt><dd>최근 24시간 수위 변화·결측 표시 20채널 + 강우 예보. 공유 1층 LSTM(은닉 64)·예보 특징 결합·지점별 출력층 9개, 파라미터 46,009개</dd></div>
+                        <div><dt>학습·선택</dt><dd>2013–2022년 학습 / 2023년 검증 / 2024년 시험. 학습자료 표준화·경계 48시간 간격, 검증 MSE 기준 모델 선택</dd></div>
+                        <div><dt>평가</dt><dd>초기값 42·52·62의 3회 평균. 공식 기준 4개 지점의 동일한 608개 지점·시각, 주의보 양성 26개·경보 양성 9개 표본</dd></div>
+                        <div><dt>예보 시점</dt><dd>발표 시각 + 15분 ≤ 예측 기준 시각 조건으로 예보 선택. 과거 자료를 이용한 회고 평가</dd></div>
+                      </dl>
+                    </div>
+                  </details>
+                  <ul class="related-publications"><li><a href="#pub-river-lstm">다중출력 LSTM 수위 예측 — 별도 8지점 실험 논문 ↗</a></li></ul>
+                </section>
+                <section class="project-topic" aria-labelledby="wildfire-title">
+                  <h5 id="wildfire-title">산불 확산 예측</h5>
+                  <ul class="project-bullets">
+                    <li><strong>목표:</strong> 위성·기상·지형 시계열로 다음 날 활성 화재 영역 예측</li>
+                    <li><strong>구성:</strong> WildfireSpreadTS · 4일·48채널 U-Net-3D · 초기값이 다른 3개 모델의 예측 확률 평균</li>
+                  </ul>
+                  <div class="topic-outcomes">
+                    <h6 id="wildfire-results">선행연구 보고값을 상회한 평균 AP</h6>
+                    <p><strong>12-fold 평균 AP 0.5020 — WACV 2026 보고값 대비 약 5.0% 높은 결과</strong></p>
+                    <table class="evidence-table">
+                      <caption>WildfireSpreadTS · 연도 기반 12-fold 평균 AP 비교</caption>
+                      <thead><tr><th scope="col">비교 모델</th><th scope="col">평균 AP</th></tr></thead>
+                      <tbody>
+                        <tr><th scope="row">UTAE (ResNet-18) · WACV 2026</th><td>0.478</td></tr>
+                        <tr><th scope="row">U-Net-3D · 본 연구 단일 모델 평균</th><td>0.4799</td></tr>
+                        <tr><th scope="row">U-Net-3D · 본 연구 3개 모델 앙상블</th><td><strong>0.5020</strong></td></tr>
+                      </tbody>
+                    </table>
+                    <p class="evidence-note table-note">AP: 평균 정밀도 · <a href="https://arxiv.org/html/2502.12003v3" target="_blank" rel="noopener noreferrer">선행논문 표 2</a> / <a href="./assets/publications/wildfire-unet3d-ensemble.pdf?v=cb10654497cd#page=8" target="_blank" rel="noopener noreferrer">본 연구 원고 표 6</a> 보고값 비교. 입력·학습 조건·모델 수는 서로 다름.</p>
+                    <p><strong>결과 해석:</strong> 앙상블로 개별 모델의 오탐 일부를 보완. 세 모델이 공통으로 놓치는 신규 활성 화재 영역은 후속 검증 항목으로 정리.</p>
+                  </div>
+                  <details class="verification-details research-appendix" id="wildfire-evaluation-details">
+                    <summary>평가 구성·앙상블 비교 보기</summary>
+                    <div class="verification-body">
+                      <dl class="method-notes" id="wildfire-evaluation-model">
+                        <div><dt>자료·분할</dt><dd>2018–2021년 미국 산불 607건, 375m 일별 자료. 2개 연도 학습 / 1개 연도 검증 / 1개 연도 시험의 12개 조합</dd></div>
+                        <div><dt>모델 선택</dt><dd>검증 F1로 학습 시점·판정 임계값 선택. 시험 영상은 32배수 중앙 crop, 분할별 시험 화소를 통합해 지표 계산 후 평균</dd></div>
+                        <div><dt>앙상블</dt><dd>초기값 42·43·44의 독립 학습 모델 확률 평균. 최근 4일 입력과 첫 입력일 이전을 포함하는 누적 화재 이력 사용</dd></div>
+                      </dl>
+                      <table class="evidence-table">
+                          <caption>원고 표 5 · 12-fold 평균, ±는 분할 간 표준편차</caption>
+                          <thead><tr><th scope="col">구성</th><th scope="col">AP</th><th scope="col">F1</th></tr></thead>
+                          <tbody>
+                            <tr><th scope="row">단일 모델 · 3회 평균</th><td>0.4799<br>± 0.1008</td><td>0.5078</td></tr>
+                            <tr><th scope="row">2개 모델 · 3쌍 평균</th><td>0.4966<br>± 0.0990</td><td>0.5180</td></tr>
+                            <tr><th scope="row">3개 모델 · 확률 평균</th><td><strong>0.5020</strong><br>± 0.0987</td><td><strong>0.5215</strong></td></tr>
+                          </tbody>
+                        </table>
+                    </div>
+                  </details>
+                  <ul class="related-publications"><li><a href="./assets/publications/wildfire-unet3d-ensemble.pdf?v=cb10654497cd" target="_blank" rel="noopener noreferrer">위성 시계열 기반 U-Net-3D 앙상블 — 원고 PDF ↗</a></li></ul>
+                </section>
+              </section>
+            </div>
+          </article>
+        </div>
+
+      </section>
+
+      <section id="publications" class="publications-section review-publications" aria-labelledby="publications-title">
+        <div class="section-heading"><h2 id="publications-title">Publications</h2><span class="section-count">7 RECORDS</span></div>
+
+        <div class="publication-group">
+          <h3 class="publication-group-title">학술지</h3>
+          <ol class="publications-list">
+            <li id="pub-rtems-kernel">
+              <span class="publication-kind">학술지<br><span>2026</span></span>
+              <div>
+                <h4 class="paper-title">RTEMS 커널 API 기반 경량 실시간 모니터링 시스템</h4>
+                <p class="paper-authors"><strong>신대현</strong>, 박주찬, 장준혁</p>
+                <p class="paper-citation">스마트미디어저널 15(3), 75–82 · 2026.03</p>
+                <div class="publication-bottom"><span class="publication-status">게재</span><a href="./assets/publications/rtems-kernel-monitoring-2026.pdf?v=f5932d3019db" target="_blank" rel="noopener noreferrer" aria-label="RTEMS 커널 API 기반 경량 실시간 모니터링 시스템 PDF · 학교 정보 마스킹본">PDF ↗</a></div>
+              </div>
+            </li>
+            <li id="pub-wildfire-ensemble">
+              <span class="publication-kind">학술지</span>
+              <div>
+                <h4 class="paper-title">활성 화재 영역 예측을 위한 위성 시계열 기반 U-Net-3D 앙상블</h4>
+                <p class="paper-authors">정재석, 지민우, <strong>신대현</strong>, 박주찬, 장준혁</p>
+                <div class="publication-bottom"><span class="publication-status">수정 후 게재 · 수정본 제출</span><a href="./assets/publications/wildfire-unet3d-ensemble.pdf?v=cb10654497cd" target="_blank" rel="noopener noreferrer" aria-label="활성 화재 영역 예측을 위한 위성 시계열 기반 U-Net-3D 앙상블 원고 PDF">PDF ↗</a></div>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="publication-group">
+          <h3 class="publication-group-title">학술대회·포스터</h3>
+          <ol class="publications-list">
+            <li id="pub-racs-poster">
+              <span class="publication-kind">포스터<br><span>2026</span></span>
+              <div>
+                <h4 class="paper-title">Interpreter-Based SPARC Emulation Framework</h4>
+                <p class="paper-authors">Juchan Park, <strong>Daehyeon Shin</strong>, Taehan Kim, Seongmin Park, Geumsook Heo, Jiho Kang, Joonhyouk Jang</p>
+                <p class="paper-citation">ACM RACS 2026 · Fukuoka, Japan · 2026.11</p>
+                <div class="publication-bottom"><span class="publication-status">포스터 발표</span><a href="./assets/publications/racs-sparc-emulation-poster-2026.pdf?v=851dd0c091ff" target="_blank" rel="noopener noreferrer" aria-label="Interpreter-Based SPARC Emulation Framework 포스터 PDF · 학교 정보 마스킹본">포스터 PDF ↗</a></div>
+              </div>
+            </li>
+            <li id="pub-river-lstm">
+              <span class="publication-kind">학술대회<br><span>2026</span></span>
+              <div>
+                <h4 class="paper-title">다중출력 LSTM을 이용한 대전 지역 하천의 다지점 수위 예측</h4>
+                <p class="paper-authors"><strong>신대현</strong>, 박주찬, 김태한, 장준혁</p>
+                <p class="paper-citation">한국정보기술학회 추계 종합학술대회 논문집, 193–194</p>
+                <div class="publication-bottom"><span class="publication-status">학술대회 논문</span><a href="./assets/publications/daejeon-river-lstm-2026.pdf?v=17c96c4f6855" target="_blank" rel="noopener noreferrer" aria-label="다중출력 LSTM을 이용한 대전 지역 하천의 다지점 수위 예측 PDF">PDF ↗</a></div>
+              </div>
+            </li>
+            <li id="pub-sparc-dispatch">
+              <span class="publication-kind">학술대회<br><span>2026</span></span>
+              <div>
+                <h4 class="paper-title">에뮬레이터 환경에서의 SPARC ISA 인터프리터 dispatch 최적화 기법</h4>
+                <p class="paper-authors">박주찬, <strong>신대현</strong>, 장준혁</p>
+                <p class="paper-citation">한국스마트미디어학회·한국디지털산업학회 춘계학술대회</p>
+                <div class="publication-bottom"><span class="publication-status">학술대회 논문</span><a href="./assets/publications/sparc-dispatch-optimization-2026.pdf?v=3a401079746f" target="_blank" rel="noopener noreferrer" aria-label="에뮬레이터 환경에서의 SPARC ISA 인터프리터 dispatch 최적화 기법 PDF">PDF ↗</a></div>
+              </div>
+            </li>
+            <li id="pub-rtems-monitoring">
+              <span class="publication-kind">학술대회<br><span>2025</span></span>
+              <div>
+                <h4 class="paper-title">RTEMS 기반 모니터링·시각화 도구</h4>
+                <p class="paper-authors"><strong>신대현</strong>, 박주찬, 장준혁</p>
+                <p class="paper-citation">한국스마트미디어학회 추계학술대회</p>
+                <div class="publication-bottom"><span class="publication-status">학술대회 논문</span><a href="./assets/publications/rtems-monitoring-visualization-2025.pdf?v=a4a976b7ef45" target="_blank" rel="noopener noreferrer" aria-label="RTEMS 기반 모니터링·시각화 도구 PDF">PDF ↗</a></div>
+              </div>
+            </li>
+            <li id="pub-rtems-events">
+              <span class="publication-kind">학술대회<br><span>2025</span></span>
+              <div>
+                <h4 class="paper-title">RTEMS QDP 실시간 모니터링을 위한 시스템 이벤트 추출</h4>
+                <p class="paper-authors">박주찬 외 · <strong>신대현</strong> 공동저자</p>
+                <p class="paper-citation">한국스마트미디어학회·한국전자거래학회 춘계학술대회</p>
+                <div class="publication-bottom"><span class="publication-status">학술대회 논문</span><a href="./assets/publications/rtems-qdp-event-extraction-2025.pdf?v=edf1c0cecd95" target="_blank" rel="noopener noreferrer" aria-label="RTEMS QDP 실시간 모니터링을 위한 시스템 이벤트 추출 PDF">PDF ↗</a></div>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+      </section>
+
+      <section id="experience" class="experience-section" aria-labelledby="experience-title">
+        <div class="section-heading"><h2 id="experience-title">Experience</h2></div>
+        <!-- LEO의 운영·조교 역할은 사용자 확인, 연도·프로그램 내용은 안내자료 기준. 인공위성개론 기간은 사용자 확인 값입니다. -->
+        <ul class="experience-list">
+          <li class="experience-dated"><div class="experience-description"><h3>LEO 인공위성시스템 캠프·경진대회</h3><p>운영·조교</p></div><p class="experience-period"><span>2024</span></p></li>
+          <li class="experience-dated"><div class="experience-description"><h3>항공우주연구원 인공위성개론</h3><p>수강</p></div><p class="experience-period"><span><time datetime="2025-12-29">2025.12.29</time> – <time datetime="2026-01-15">2026.01.15</time></span></p></li>
+          <li class="experience-dated"><div class="experience-description"><h3>2025 Global CDP</h3><p>베트남 투저우못 대학</p></div><p class="experience-period"><span><time datetime="2025-01-15">2025.01.15</time> – <time datetime="2025-01-22">2025.01.22</time></span></p></li>
+          <li class="experience-dated"><div class="experience-description"><h3>2024 LEO인공위성시스템 Global CDP</h3><p>베트남 호치민 산업대학</p></div><p class="experience-period"><span><time datetime="2024-08-12">2024.08.12</time> – <time datetime="2024-08-19">2024.08.19</time></span></p></li>
+        </ul>
+      </section>
+
+      <footer class="page-footer"><span>© 신대현</span><div><a href="#about">맨 위로 ↑</a></div></footer>
+    </main>
+  </div>
+</body>
+</html>
